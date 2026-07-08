@@ -1,6 +1,6 @@
 ## Hello there 👋
 
-I'm a Junior Data Engineer working in energy sector with GIS background, diving deeper into data engineering.
+I'm a Junior Data Engineer working in energy sector.
 I build data processing pipelines for geo and non-geo data :earth_africa:
 
 Currently I'm working on
