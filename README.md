@@ -1,13 +1,6 @@
 ## Hello there 👋
 
-I'm a Junior Data Engineer working in energy sector.
-I build data processing pipelines for geo and non-geo data :earth_africa:
-
-Currently I'm working on
-
-- Satellite data processing (Sentinel/Landsat) :satellite:
-- Data extraction and validation pipelines
-- Data pipelines for geospatial data
+I'm a Data Engineer working in energy sector.
 
 <!--
 **ptrkmlnrsk/ptrkmlnrsk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
