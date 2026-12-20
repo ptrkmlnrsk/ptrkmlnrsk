@@ -1,6 +1,7 @@
 ## Hello there 👋
 
 I'm a Data Engineer with GIS background, working currently in energy sector⚡
+
 My current work focuses on:
 - maintaining data pipelines
 - refactoring legacy code,
