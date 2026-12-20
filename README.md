@@ -1,7 +1,14 @@
 ## Hello there 👋
 
-I'm a Data Engineer working in energy sector.
+I'm a Data Engineer with GIS background, working currently in energy sector⚡
+My current work focuses on:
+- maintaining data pipelines
+- refactoring legacy code,
+- gathering requirements from internal stakeholders,
+- designing data-driven solutions,
+- and modelling PostgreSQL databases.
 
+Outside of work, I enjoy building my own data engineering projects, exploring Big Data technologies, and diving deeper into software design. I have a particular appreciation for clean, well-structured code and maintainable architecture 😄
 <!--
 **ptrkmlnrsk/ptrkmlnrsk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
