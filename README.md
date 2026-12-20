@@ -7,7 +7,7 @@ My current work focuses on:
 - refactoring legacy code,
 - gathering requirements from internal stakeholders,
 - designing data-driven solutions,
-- and modelling PostgreSQL databases.
+- modelling PostgreSQL databases.
 
 Outside of work, I enjoy building my own data engineering projects, exploring Big Data technologies, and diving deeper into software design. I have a particular appreciation for clean, well-structured code and maintainable architecture 😄
 <!--
